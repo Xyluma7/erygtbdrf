@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Button</title>
+</head>
+<body>
+    <button onclick="testFetch()">Test POST Request</button>
+    <div id="result"></div>
+    
+    <script>
+        async function testFetch() {
+            console.log('Test button clicked');
+            try {
+                const response = await fetch('/api/auth/request-verification', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ username: 'sellersell23424' }),
+                });
+                
+                const data = await response.json();
+                console.log('Response:', data);
+                document.getElementById('result').innerHTML = JSON.stringify(data, null, 2);
+            } catch (error) {
+                console.error('Error:', error);
+                document.getElementById('result').innerHTML = 'Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

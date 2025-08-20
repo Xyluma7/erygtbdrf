@@ -1,0 +1,96 @@
+export const comprehensiveAdoptmePets = [
+  // Legendary Tier - Ultra High Value
+  { name: "Shadow Dragon", rarity: "Legendary", value: "420.0", image: "https://example.com/shadow-dragon.png" },
+  { name: "Bat Dragon", rarity: "Legendary", value: "382.0", image: "https://example.com/bat-dragon.png" },
+  { name: "Giraffe", rarity: "Legendary", value: "198.0", image: "https://example.com/giraffe.png" },
+  { name: "Frost Dragon", rarity: "Legendary", value: "150.0", image: "https://example.com/frost-dragon.png" },
+  
+  // Legendary Tier - High Value
+  { name: "Owl", rarity: "Legendary", value: "121.0", image: "https://example.com/owl.png" },
+  { name: "Parrot", rarity: "Legendary", value: "94.0", image: "https://example.com/parrot.png" },
+  { name: "Crow", rarity: "Legendary", value: "77.0", image: "https://example.com/crow.png" },
+  { name: "Diamond Butterfly", rarity: "Legendary", value: "70.0", image: "https://static.wikia.nocookie.net/adoptme/images/5/5c/DiamondButterflyAM.png" },
+  { name: "Evil Unicorn", rarity: "Legendary", value: "68.0", image: "https://static.wikia.nocookie.net/adoptme/images/4/43/Evil_unicorn.png" },
+  { name: "Balloon Unicorn", rarity: "Legendary", value: "46.5", image: "https://static.wikia.nocookie.net/adoptme/images/7/7d/BalloonUnicornAM.png" },
+  
+  // Legendary Tier - Mid-High Value  
+  { name: "Hedgehog", rarity: "Legendary", value: "41.0", image: "https://example.com/hedgehog.png" },
+  { name: "Blazing Lion", rarity: "Legendary", value: "40.0", image: "https://static.wikia.nocookie.net/adoptme/images/5/5e/Blazing_Lion_Pet.PNG" },
+  { name: "African Wild Dog", rarity: "Legendary", value: "39.0", image: "https://static.wikia.nocookie.net/adoptme/images/a/a9/African_Wild_Dog_Pet.PNG" },
+  { name: "Orchid Butterfly", rarity: "Legendary", value: "35.0", image: "https://static.wikia.nocookie.net/adoptme/images/f/f1/Orchid_Butterfly_Pet.PNG" },
+  { name: "Arctic Reindeer", rarity: "Legendary", value: "30.5", image: "https://example.com/arctic-reindeer.png" },
+  { name: "Dalmatian", rarity: "Legendary", value: "27.0", image: "https://static.wikia.nocookie.net/adoptme/images/5/5f/Dalmatian_Pet.PNG" },
+  { name: "Pelican", rarity: "Legendary", value: "27.0", image: "https://static.wikia.nocookie.net/adoptme/images/c/c4/Pelican_Pet.PNG" },
+  { name: "Monkey King", rarity: "Legendary", value: "22.0", image: "https://static.wikia.nocookie.net/adoptme/images/a/a1/Monkey_King_Pet.PNG" },
+  
+  // Legendary Tier - Mid Value
+  { name: "Cow", rarity: "Legendary", value: "20.75", image: "https://example.com/cow.png" },
+  { name: "Turtle", rarity: "Legendary", value: "19.75", image: "https://example.com/turtle.png" },
+  { name: "Haetae", rarity: "Legendary", value: "17.75", image: "https://static.wikia.nocookie.net/adoptme/images/d/d5/Haetae_Pet.PNG" },
+  { name: "Flamingo", rarity: "Legendary", value: "17.5", image: "https://static.wikia.nocookie.net/adoptme/images/f/fc/FlamingoAM.png" },
+  { name: "Frostbite Bear", rarity: "Legendary", value: "17.0", image: "https://static.wikia.nocookie.net/adoptme/images/b/b8/Frostbite_Bear_Pet.PNG" },
+  { name: "Hot Doggo", rarity: "Legendary", value: "15.5", image: "https://static.wikia.nocookie.net/adoptme/images/9/9c/Hot_Doggo_Pet.PNG" },
+  { name: "Albino Monkey", rarity: "Legendary", value: "15.25", image: "https://static.wikia.nocookie.net/adoptme/images/2/2a/Albino_Monkey_Pet.PNG" },
+  { name: "Strawberry Shortcake Bat Dragon", rarity: "Legendary", value: "15.25", image: "https://static.wikia.nocookie.net/adoptme/images/1/1f/Strawberry_Shortcake_Bat_Dragon_Pet.PNG" },
+  { name: "Peppermint Penguin", rarity: "Legendary", value: "15.0", image: "https://static.wikia.nocookie.net/adoptme/images/c/c8/Peppermint_Penguin_Pet.PNG" },
+  { name: "Mini Pig", rarity: "Legendary", value: "14.0", image: "https://static.wikia.nocookie.net/adoptme/images/7/7b/Mini_Pig_Pet.PNG" },
+  { name: "Chocolate Chip Bat Dragon", rarity: "Legendary", value: "13.5", image: "https://static.wikia.nocookie.net/adoptme/images/4/4e/Chocolate_Chip_Bat_Dragon_Pet.PNG" },
+  { name: "Kangaroo", rarity: "Legendary", value: "13.25", image: "https://static.wikia.nocookie.net/adoptme/images/8/8c/KangarooAM.png" },
+  { name: "Elephant", rarity: "Legendary", value: "13.0", image: "https://static.wikia.nocookie.net/adoptme/images/b/b5/ElephantAM.png" },
+  { name: "Caterpillar", rarity: "Legendary", value: "13.0", image: "https://static.wikia.nocookie.net/adoptme/images/e/e9/Caterpillar_Pet.PNG" },
+  { name: "Diamond Hummingbird", rarity: "Legendary", value: "13.0", image: "https://static.wikia.nocookie.net/adoptme/images/a/a5/Diamond_Hummingbird_Pet.PNG" },
+  { name: "Candyfloss Chick", rarity: "Legendary", value: "12.5", image: "https://static.wikia.nocookie.net/adoptme/images/7/73/Candyfloss_Chick_Pet.PNG" },
+  { name: "Pirate Ghost Capuchin Monkey", rarity: "Legendary", value: "12.5", image: "https://static.wikia.nocookie.net/adoptme/images/9/9e/Pirate_Ghost_Capuchin_Monkey_Pet.PNG" },
+  { name: "Blue Dog", rarity: "Legendary", value: "12.0", image: "https://static.wikia.nocookie.net/adoptme/images/3/33/Blue_dog.png" },
+  { name: "Papa Moose", rarity: "Legendary", value: "12.0", image: "https://static.wikia.nocookie.net/adoptme/images/8/8d/Papa_Moose_Pet.PNG" },
+  { name: "Undead Jousting Horse", rarity: "Legendary", value: "11.5", image: "https://static.wikia.nocookie.net/adoptme/images/c/c2/Undead_Jousting_Horse_Pet.PNG" },
+  { name: "Black-Chested Pheasant", rarity: "Legendary", value: "11.25", image: "https://static.wikia.nocookie.net/adoptme/images/a/ab/Black-Chested_Pheasant_Pet.PNG" },
+  { name: "Crocodile", rarity: "Legendary", value: "11.0", image: "https://static.wikia.nocookie.net/adoptme/images/b/b4/CrocodileAM.png" },
+  { name: "Diamond Amazon", rarity: "Legendary", value: "11.0", image: "https://static.wikia.nocookie.net/adoptme/images/f/f2/Diamond_Amazon_Pet.PNG" },
+  { name: "Jekyll Hydra", rarity: "Legendary", value: "11.0", image: "https://static.wikia.nocookie.net/adoptme/images/1/1a/Jekyll_Hydra_Pet.PNG" },
+  { name: "Goose", rarity: "Legendary", value: "10.25", image: "https://static.wikia.nocookie.net/adoptme/images/2/2c/Goose_Pet.PNG" },
+  { name: "Lion", rarity: "Legendary", value: "9.5", image: "https://static.wikia.nocookie.net/adoptme/images/f/fe/LionAM.png" },
+  
+  // Ultra Rare Tier
+  { name: "Irish Water Spaniel", rarity: "Ultra-Rare", value: "9.0", image: "https://static.wikia.nocookie.net/adoptme/images/7/73/Irish_Water_Spaniel_Pet.PNG" },
+  { name: "Royal Mistletroll", rarity: "Ultra-Rare", value: "8.5", image: "https://static.wikia.nocookie.net/adoptme/images/d/d6/Royal_Mistletroll_Pet.PNG" },
+  { name: "Fairy Bat Dragon", rarity: "Ultra-Rare", value: "8.25", image: "https://static.wikia.nocookie.net/adoptme/images/e/eb/Fairy_Bat_Dragon_Pet.PNG" },
+  { name: "Frost Unicorn", rarity: "Ultra-Rare", value: "8.0", image: "https://static.wikia.nocookie.net/adoptme/images/4/47/Frost_Unicorn_Pet.PNG" },
+  { name: "Purple Butterfly", rarity: "Ultra-Rare", value: "7.5", image: "https://static.wikia.nocookie.net/adoptme/images/c/c1/Purple_Butterfly_Pet.PNG" },
+  { name: "Border Collie", rarity: "Ultra-Rare", value: "7.5", image: "https://static.wikia.nocookie.net/adoptme/images/5/5a/Border_Collie_Pet.PNG" },
+  { name: "Tortuga De La Isla", rarity: "Ultra-Rare", value: "7.5", image: "https://static.wikia.nocookie.net/adoptme/images/f/f9/Tortuga_De_La_Isla_Pet.PNG" },
+  { name: "Mermicorn", rarity: "Ultra-Rare", value: "7.0", image: "https://static.wikia.nocookie.net/adoptme/images/8/8e/Mermicorn_Pet.PNG" },
+  { name: "Emperor Gorilla", rarity: "Ultra-Rare", value: "6.5", image: "https://static.wikia.nocookie.net/adoptme/images/2/2f/Emperor_Gorilla_Pet.PNG" },
+  { name: "Many Mackerel", rarity: "Ultra-Rare", value: "6.5", image: "https://static.wikia.nocookie.net/adoptme/images/b/bf/Many_Mackerel_Pet.PNG" },
+  { name: "Goat", rarity: "Ultra-Rare", value: "6.0", image: "https://static.wikia.nocookie.net/adoptme/images/a/a7/Goat_Pet.PNG" },
+  
+  // Rare Tier
+  { name: "Unicorn", rarity: "Rare", value: "3.5", image: "https://example.com/unicorn.png" },
+  { name: "Dragon", rarity: "Rare", value: "3.5", image: "https://example.com/dragon.png" },
+  { name: "Griffin", rarity: "Rare", value: "3.25", image: "https://static.wikia.nocookie.net/adoptme/images/3/3a/GriffinAM.png" },
+  { name: "Goldhorn", rarity: "Rare", value: "3.25", image: "https://static.wikia.nocookie.net/adoptme/images/b/ba/Goldhorn_Pet.PNG" },
+  { name: "Kitsune", rarity: "Rare", value: "3.0", image: "https://static.wikia.nocookie.net/adoptme/images/7/7c/Kitsune_Pet.PNG" },
+  { name: "Peacock", rarity: "Rare", value: "3.0", image: "https://static.wikia.nocookie.net/adoptme/images/a/a8/Peacock_Pet.PNG" },
+  { name: "Robodog", rarity: "Rare", value: "2.75", image: "https://static.wikia.nocookie.net/adoptme/images/f/f4/Robodog_Pet.PNG" },
+  { name: "Cerberus", rarity: "Rare", value: "2.5", image: "https://static.wikia.nocookie.net/adoptme/images/e/e9/Cerberus_Pet.PNG" },
+  { name: "Octopus", rarity: "Rare", value: "2.5", image: "https://static.wikia.nocookie.net/adoptme/images/d/d8/Octopus_Pet.PNG" },
+  { name: "Shark", rarity: "Rare", value: "2.25", image: "https://static.wikia.nocookie.net/adoptme/images/2/2c/Shark_Pet.PNG" },
+  { name: "T-Rex", rarity: "Rare", value: "2.0", image: "https://static.wikia.nocookie.net/adoptme/images/f/ff/T-Rex_Pet.PNG" },
+  { name: "Dodo", rarity: "Rare", value: "2.0", image: "https://static.wikia.nocookie.net/adoptme/images/0/0e/Dodo_Pet.PNG" },
+  { name: "Snow Owl", rarity: "Rare", value: "1.75", image: "https://static.wikia.nocookie.net/adoptme/images/2/2f/Snow_Owl_Pet.PNG" },
+  { name: "Phoenix", rarity: "Rare", value: "1.5", image: "https://static.wikia.nocookie.net/adoptme/images/3/39/Phoenix_Pet.PNG" },
+  { name: "King Bee", rarity: "Rare", value: "1.25", image: "https://static.wikia.nocookie.net/adoptme/images/d/dc/King_Bee_Pet.PNG" },
+  { name: "Queen Bee", rarity: "Rare", value: "1.0", image: "https://static.wikia.nocookie.net/adoptme/images/c/c8/Queen_Bee_Pet.PNG" },
+  
+  // Uncommon Tier
+  { name: "Bee", rarity: "Uncommon", value: "0.75", image: "https://static.wikia.nocookie.net/adoptme/images/3/37/Bee_Pet.PNG" },
+  { name: "Ladybug", rarity: "Uncommon", value: "0.5", image: "https://static.wikia.nocookie.net/adoptme/images/8/8f/Ladybug_Pet.PNG" },
+  { name: "Penguin", rarity: "Uncommon", value: "0.25", image: "https://static.wikia.nocookie.net/adoptme/images/b/b8/Penguin_Pet.PNG" },
+  { name: "Red Panda", rarity: "Uncommon", value: "0.25", image: "https://static.wikia.nocookie.net/adoptme/images/f/f9/Red_Panda_Pet.PNG" },
+  
+  // Common Tier
+  { name: "Dog", rarity: "Common", value: "0.1", image: "https://static.wikia.nocookie.net/adoptme/images/a/a8/DogAM.png" },
+  { name: "Cat", rarity: "Common", value: "0.1", image: "https://static.wikia.nocookie.net/adoptme/images/9/99/CatAM.png" },
+  { name: "Robin", rarity: "Common", value: "0.05", image: "https://static.wikia.nocookie.net/adoptme/images/b/b3/RobinAM.png" },
+  { name: "Buffalo", rarity: "Common", value: "0.05", image: "https://static.wikia.nocookie.net/adoptme/images/7/74/BuffaloAM.png" }
+];
